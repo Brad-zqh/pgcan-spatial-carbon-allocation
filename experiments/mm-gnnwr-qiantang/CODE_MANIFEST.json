@@ -1,0 +1,91 @@
+{
+  "project": "MM-GNNWR Qiantang industrial carbon allocation",
+  "source_snapshot": "2026-12-02 r20 handover code bundle",
+  "data_included": false,
+  "predictions_included": false,
+  "weights_included": false,
+  "word_or_pdf_files_included": false,
+  "third_party_vendor_implementations_included": false,
+  "files": [
+    {
+      "path": "current190/code/video_joint_20261121_model.py",
+      "component": "current190_model",
+      "bytes": 7204,
+      "sha256": "5a0c39c034c3ff055729dff78cb651d57ce7601f03093a7e4968a3d09455058d",
+      "source_sha256": "5a0c39c034c3ff055729dff78cb651d57ce7601f03093a7e4968a3d09455058d",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/code/video_joint_20261121_runner.py",
+      "component": "current190_runner",
+      "bytes": 28101,
+      "sha256": "ddf350deb066e7b20d4f06e7701c9b3e6a9ae4aea31a2c2a9883d1a3f6f83c65",
+      "source_sha256": "ddf350deb066e7b20d4f06e7701c9b3e6a9ae4aea31a2c2a9883d1a3f6f83c65",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/code/video_joint_20261121_data.py",
+      "component": "current190_data_adapter",
+      "bytes": 26646,
+      "sha256": "8cb8dff92f1f79bcc5fc0537960d65a0a5793265e1ee11cf89f89c34f5a64a7a",
+      "source_sha256": "8cb8dff92f1f79bcc5fc0537960d65a0a5793265e1ee11cf89f89c34f5a64a7a",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/code/video_joint_20261121_baselines.py",
+      "component": "registered_baselines",
+      "bytes": 8924,
+      "sha256": "25cc67d5b369ad9d38bddbe938be4580f8b4814e3e5d5629320a8a0d28e35818",
+      "source_sha256": "25cc67d5b369ad9d38bddbe938be4580f8b4814e3e5d5629320a8a0d28e35818",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/code/video_joint_20261121_checks.py",
+      "component": "code_checks",
+      "bytes": 18852,
+      "sha256": "2368207dde95ec4b4259f6115974956f18695056c14cb7cbb301babe6f4e1cb1",
+      "source_sha256": "2368207dde95ec4b4259f6115974956f18695056c14cb7cbb301babe6f4e1cb1",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/source_snapshot/c_source_core.py",
+      "component": "pinned_source_snapshot",
+      "bytes": 17577,
+      "sha256": "4b34173d473f4cd922b66771e5a0a09886e95ecd8a95faa0e6361ebd3d45db45",
+      "source_sha256": "4b34173d473f4cd922b66771e5a0a09886e95ecd8a95faa0e6361ebd3d45db45",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "current190/source_snapshot/media_primitives.py",
+      "component": "pinned_source_snapshot",
+      "bytes": 5219,
+      "sha256": "4c091022a0d0bfd531dff32a1b3a8a996bf97626d7d73b591a4f5b52e94a9dce",
+      "source_sha256": "4c091022a0d0bfd531dff32a1b3a8a996bf97626d7d73b591a4f5b52e94a9dce",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "analysis/replay_frozen_scores.py",
+      "component": "frozen_score_replay",
+      "bytes": 8026,
+      "sha256": "f838b133f7932ae010ce8d74d77f4dbcf2f2270fd874fdb6795a4e071ef129f1",
+      "source_sha256": "f838b133f7932ae010ce8d74d77f4dbcf2f2270fd874fdb6795a4e071ef129f1",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    },
+    {
+      "path": "figures/render_supplement.py",
+      "component": "supplementary_figure_source",
+      "bytes": 17514,
+      "sha256": "da5dd5621614dad9785d3c3d247a1b5db766fce30e112604779c2bdfe8b45e66",
+      "source_sha256": "0f0df878f358cd16412b59aaf738f64e2d482b06d6393ab885669114ca9c3498",
+      "adaptation": "Normalized text to UTF-8 without BOM and removed one unused python-docx import; plotting code and calculations unchanged."
+    },
+    {
+      "path": "figures/profile_evidence.py",
+      "component": "figure_data_profile",
+      "bytes": 1576,
+      "sha256": "c2b9d10e7bf97f8e73bac288551238b219dd3e362b632b2b43a64baea85fb16d",
+      "source_sha256": "c2b9d10e7bf97f8e73bac288551238b219dd3e362b632b2b43a64baea85fb16d",
+      "adaptation": "Text normalized to UTF-8 without BOM; code logic unchanged."
+    }
+  ]
+}
